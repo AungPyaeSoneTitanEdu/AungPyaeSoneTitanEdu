@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://github.com/AungPyaeSoneUCS" aria-label="Aung Pyae Sone on GitHub">
+  <a href="https://github.com/AungPyaeSoneTitanEdu" aria-label="Aung Pyae Sone on GitHub">
     <img src="./assets/profile-banner.svg" alt="Aung Pyae Sone — Full-Stack Web and Mobile Developer" width="100%" />
   </a>
 </div>
@@ -10,7 +10,7 @@
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AungPyaeSoneUCS)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AungPyaeSoneTitanEdu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/AungPyaeSoneUCS)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aungpyaesone.ucsm@gmail.com)
 [![Phone](https://img.shields.io/badge/09674000113-25D366?style=for-the-badge&logo=phonepe&logoColor=white)](tel:+959674000113)
@@ -29,8 +29,8 @@
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=AungPyaeSoneUCS&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/AungPyaeSoneUCS?style=for-the-badge&logo=github&logoColor=white&color=1d4ed8&label=FOLLOWERS" alt="GitHub followers" />
+  <img src="https://komarev.com/ghpvc/?username=AungPyaeSoneTitanEdu&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/AungPyaeSoneTitanEdu?style=for-the-badge&logo=github&logoColor=white&color=1d4ed8&label=FOLLOWERS" alt="GitHub followers" />
   <img src="https://img.shields.io/badge/FOCUS-FULL--STACK%20%26%20CLOUD-7c3aed?style=for-the-badge" alt="Focus: full-stack and cloud" />
 </div>
 
@@ -51,7 +51,7 @@ Computer Science graduate and full-stack developer creating dependable, scalable
 ```ts
 const developer = {
   name: "Aung Pyae Sone",
-  handle: "AungPyaeSoneUCS",
+  handle: "AungPyaeSoneTitanEdu",
   role: "Full-Stack Web & Mobile Developer",
   languages: ["Java", "C#", "Python", "HTML", "CSS", "JavaScript", "TypeScript", "PHP"],
   focus: ["Full-Stack Web", "Mobile", "Cloud & DevOps"],
@@ -61,7 +61,7 @@ const developer = {
   contact: {
     phone: "09674000113",
     email: "aungpyaesone.ucsm@gmail.com",
-    github: "https://github.com/AungPyaeSoneUCS",
+    github: "https://github.com/AungPyaeSoneTitanEdu",
   },
 } as const;
 ```
@@ -129,30 +129,30 @@ const developer = {
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="30" alt="" /> GitHub Analytics
 
 <div align="center">
-  <img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AungPyaeSoneUCS&theme=tokyonight" alt="GitHub statistics" />
-  <img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AungPyaeSoneUCS&theme=tokyonight" alt="Repository languages" />
+  <img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AungPyaeSoneTitanEdu&theme=tokyonight" alt="GitHub statistics" />
+  <img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AungPyaeSoneTitanEdu&theme=tokyonight" alt="Repository languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=AungPyaeSoneUCS&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=AungPyaeSoneTitanEdu&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AungPyaeSoneUCS&theme=tokyonight" alt="GitHub profile summary" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AungPyaeSoneTitanEdu&theme=tokyonight" alt="GitHub profile summary" />
 </div>
 
 <div align="center">
-  <img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AungPyaeSoneUCS&theme=tokyonight" alt="Most used commit languages" />
-  <img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AungPyaeSoneUCS&theme=tokyonight&utcOffset=6.5" alt="Most productive time" />
+  <img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AungPyaeSoneTitanEdu&theme=tokyonight" alt="Most used commit languages" />
+  <img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AungPyaeSoneTitanEdu&theme=tokyonight&utcOffset=6.5" alt="Most productive time" />
 </div>
 
 ### 🐍 Contribution Snake
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AungPyaeSoneUCS/AungPyaeSoneUCS/refs/heads/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AungPyaeSoneUCS/AungPyaeSoneUCS/refs/heads/output/github-snake.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/AungPyaeSoneUCS/AungPyaeSoneUCS/refs/heads/output/github-snake-dark.svg" alt="GitHub contribution snake animation" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AungPyaeSoneTitanEdu/AungPyaeSoneTitanEdu/refs/heads/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AungPyaeSoneTitanEdu/AungPyaeSoneTitanEdu/refs/heads/output/github-snake.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/AungPyaeSoneTitanEdu/AungPyaeSoneTitanEdu/refs/heads/output/github-snake-dark.svg" alt="GitHub contribution snake animation" />
   </picture>
   <sub>Automatically regenerated every 12 hours by GitHub Actions.</sub>
 </div>
@@ -219,7 +219,7 @@ Click any card to open the live project.
 | Viber | [09674000113](tel:+959674000113) |
 | Telegram | [@AungPyaeSoneDev](https://t.me/AungPyaeSoneDev) |
 | Email | [aungpyaesone.ucsm@gmail.com](mailto:aungpyaesone.ucsm@gmail.com) |
-| GitHub | [AungPyaeSoneUCS](https://github.com/AungPyaeSoneUCS) |
+| GitHub | [AungPyaeSoneTitanEdu](https://github.com/AungPyaeSoneTitanEdu) |
 | LinkedIn | [AungPyaeSoneUCS](https://www.linkedin.com/in/AungPyaeSoneUCS) |
 
 <img src="./assets/section-divider.svg" width="100%" alt="" />
@@ -230,8 +230,8 @@ Click any card to open the live project.
 
 <div align="center">
   <p><b>⭐ Found this profile useful? Give the repository a star.</b></p>
-  <a href="https://github.com/AungPyaeSoneUCS/AungPyaeSoneUCS/stargazers" aria-label="Star this repository">
-    <img src="https://img.shields.io/github/stars/AungPyaeSoneUCS/AungPyaeSoneUCS?style=for-the-badge&logo=github&logoColor=white&label=Star" alt="Star this repository" />
+  <a href="https://github.com/AungPyaeSoneTitanEdu/AungPyaeSoneTitanEdu/stargazers" aria-label="Star this repository">
+    <img src="https://img.shields.io/github/stars/AungPyaeSoneTitanEdu/AungPyaeSoneTitanEdu?style=for-the-badge&logo=github&logoColor=white&label=Star" alt="Star this repository" />
   </a>
   <p><sub>Designed with HTML, CSS, JavaScript &amp; animated SVG · installable PWA with offline shell · <a href="https://aungpyaesone.vercel.app/">View the interactive portfolio</a></sub></p>
 </div>

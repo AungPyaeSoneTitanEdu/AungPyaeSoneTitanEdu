@@ -18,9 +18,9 @@
     </td>
     <td align="center" valign="top" width="35%">
       <h3>👨‍💻 Maintainer</h3>
-      <a href="https://github.com/AungPyaeSoneUCS"><b>Aung Pyae Sone</b></a><br>
-      <sub>@AungPyaeSoneUCS · Full-Stack Developer</sub><br><br>
-      <a href="https://github.com/AungPyaeSoneUCS"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+      <a href="https://github.com/AungPyaeSoneTitanEdu"><b>Aung Pyae Sone</b></a><br>
+      <sub>@AungPyaeSoneTitanEdu · Full-Stack Developer</sub><br><br>
+      <a href="https://github.com/AungPyaeSoneTitanEdu"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
       <a href="mailto:aungpyaesone.ucsm@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
       <a href="tel:+959674000113"><img src="https://img.shields.io/badge/09674000113-25D366?style=flat-square&logo=phonepe&logoColor=white" alt="Phone" /></a>
     </td>
@@ -30,7 +30,7 @@
 <div align="center">
   <img src="https://img.shields.io/badge/resources-100%2B-1d4ed8?style=for-the-badge" alt="100+ resources" />
   <img src="https://img.shields.io/badge/categories-13-7c3aed?style=for-the-badge" alt="13 categories" />
-  <img src="https://img.shields.io/github/last-commit/AungPyaeSoneUCS/AungPyaeSoneUCS?label=last%20updated&style=for-the-badge&color=0ea5e9" alt="Last updated" />
+  <img src="https://img.shields.io/github/last-commit/AungPyaeSoneTitanEdu/AungPyaeSoneTitanEdu?label=last%20updated&style=for-the-badge&color=0ea5e9" alt="Last updated" />
   <img src="https://img.shields.io/badge/PRs-welcome-22c55e?style=for-the-badge" alt="Pull requests welcome" />
 </div>
 
@@ -334,7 +334,7 @@ These are kept because they document important work or remain useful as historic
 
 Found a better repository or a broken link? Contributions are welcome.
 
-1. Open an [issue](https://github.com/AungPyaeSoneUCS/AungPyaeSoneUCS/issues) or submit a pull request.
+1. Open an [issue](https://github.com/AungPyaeSoneTitanEdu/AungPyaeSoneTitanEdu/issues) or submit a pull request.
 2. Add the repository name, primary language or stack, and a one-line description.
 3. Make sure the link works and the project is genuinely Myanmar-focused.
 4. Keep descriptions factual and free of marketing language.
@@ -352,9 +352,9 @@ Please do not add unrelated self-promotion, dead projects or duplicate entries.
 This list builds on the work of the Myanmar open-source community, especially the maintainers of [Awesome-Myanmar](https://github.com/chanmratekoko/Awesome-Myanmar), [awesome-myanmar-unicode](https://github.com/khzaw/awesome-myanmar-unicode) and [awesome-myanmar-nlp](https://github.com/swanhtet1992/awesome-myanmar-nlp).
 
 <div align="center">
-  <sub>Curated and maintained by <a href="https://github.com/AungPyaeSoneUCS"><b>Aung Pyae Sone</b></a> · Developer @AungPyaeSoneUCS</sub>
+  <sub>Curated and maintained by <a href="https://github.com/AungPyaeSoneTitanEdu"><b>Aung Pyae Sone</b></a> · Developer @AungPyaeSoneTitanEdu</sub>
   <br><br>
-  <a href="https://github.com/AungPyaeSoneUCS"><img src="https://img.shields.io/badge/GitHub-AungPyaeSoneUCS-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/AungPyaeSoneTitanEdu"><img src="https://img.shields.io/badge/GitHub-AungPyaeSoneTitanEdu-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="mailto:aungpyaesone.ucsm@gmail.com"><img src="https://img.shields.io/badge/Email-aungpyaesone.ucsm%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="tel:+959674000113"><img src="https://img.shields.io/badge/Phone-09674000113-25D366?style=for-the-badge&logo=phonepe&logoColor=white" alt="Phone" /></a>
 </div>

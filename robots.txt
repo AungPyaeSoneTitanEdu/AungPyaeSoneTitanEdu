@@ -5,4 +5,4 @@ Disallow: /aps-admin/
 # Portfolio of Aung Pyae Sone — static single-page site.
 # Contact: aungpyaesone.ucsm@gmail.com
 
-Sitemap: https://AungPyaeSoneUCS.github.io/AungPyaeSoneUCS/sitemap.xml
+Sitemap: https://AungPyaeSoneTitanEdu.github.io/AungPyaeSoneTitanEdu/sitemap.xml
